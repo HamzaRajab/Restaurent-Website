@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"/><meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <title>Nafuant — Menu</title>
+  <meta name="description" content="Explore Nafuant menu: burgers, pizzas, wings, shakes."/>
+  <meta property="og:image" content="images/og-cover.jpg"/>
+  <link rel="icon" href="images/favicon.ico" sizes="any">
+  <link rel="icon" href="images/icon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="images/apple-touch-icon.png">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+<div class="site">
+
+  <div class="strip"><div class="container strip__inner"><span>Free delivery on orders over PKR 1500</span><a class="strip__link" href="contact.html#reservation">Book Table</a></div></div>
+
+  <header class="header">
+    <div class="container header__inner">
+      <a class="logo" href="index.html"><img src="logo.jpg" alt="Nafuant" height="28"/></a>
+      <input type="checkbox" id="nav-toggle" class="nav-toggle"><label for="nav-toggle" class="hamburger"><span></span><span></span><span></span></label>
+      <nav class="nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html" class="is-active">Menu</a>
+        <a href="about.html">About</a>
+        <a href="gallery.html">Gallery</a>
+        <a href="contact.html">Contact</a>
+      </nav>
+      <a class="btn btn--primary header__cta" href="contact.html#reservation">Book Table</a>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="page-hero"><div class="container page-hero__inner"><h1 class="page-hero__title">Our Menu</h1><p class="page-hero__sub">Swap placeholder images with your actual dishes.</p></div></section>
+
+    <section class="section">
+      <div class="container">
+        <div class="tabs">
+          <span class="tab is-on">Burgers</span>
+          <span class="tab">Pizzas</span>
+          <span class="tab">Sides</span>
+          <span class="tab">Drinks</span>
+          <span class="tab">Desserts</span>
+        </div>
+
+        <div class="grid grid--menu">
+          <!-- Repeat menu cards as needed -->
+          <article class="card"><div class="card__imgwrap"><img src="beefburger.png" alt="Classic Beef Burger" class="card__img" loading="lazy" decoding="async" width="1200" height="800"><span class="badge">PKR 799</span></div><div class="card__body"><h3 class="card__title">Classic Beef Burger</h3><p class="card__text">Smoky patty, cheddar, secret sauce.</p></div></article>
+          <article class="card"><div class="card__imgwrap"><img src="chicken.png" alt="Crispy Chicken Burger" class="card__img" loading="lazy" decoding="async" width="1200" height="800"><span class="badge">PKR 699</span></div><div class="card__body"><h3 class="card__title">Crispy Chicken Burger</h3><p class="card__text">Double crunch fillet, mayo, lettuce.</p></div></article>
+          <article class="card"><div class="card__imgwrap"><img src="fries.png" alt="Loaded Fries" class="card__img" loading="lazy" decoding="async" width="1200" height="800"><span class="badge">PKR 399</span></div><div class="card__body"><h3 class="card__title">Loaded Fries</h3><p class="card__text">Cheese drizzle, jalapeños, herbs.</p></div></article>
+          <article class="card"><div class="card__imgwrap"><img src="pizza.png" alt="Pepperoni Pizza" class="card__img" loading="lazy" decoding="async" width="1200" height="800"><span class="badge">PKR 1,199</span></div><div class="card__body"><h3 class="card__title">Pepperoni Pizza (9")</h3><p class="card__text">Stone-baked, classic pepperoni.</p></div></article>
+          <article class="card"><div class="card__imgwrap"><img src="wings.png" alt="BBQ Wings" class="card__img" loading="lazy" decoding="async" width="1200" height="800"><span class="badge">PKR 649</span></div><div class="card__body"><h3 class="card__title">BBQ Wings (6pc)</h3><p class="card__text">Sticky, smoky, finger-licking.</p></div></article>
+          <article class="card"><div class="card__imgwrap"><img src="shake.png" alt="Chocolate Shake" class="card__img" loading="lazy" decoding="async" width="1200" height="800"><span class="badge">PKR 349</span></div><div class="card__body"><h3 class="card__title">Chocolate Shake</h3><p class="card__text">Thick & rich cacao swirl.</p></div></article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer__grid">
+      <div class="footer__col"><img src="logo.jpg" alt="Nafuant" height="26" class="logo--footer"/><p>Fast food that respects your time and taste buds.</p></div>
+      <div class="footer__col"><h4>Hours</h4><p>Mon–Sun: 11:00 – 02:00</p></div>
+      <div class="footer__col"><h4>Visit</h4><p>F-7 Markaz, Islamabad<br>Pakistan</p></div>
+      <div class="footer__col"><h4>Contact</h4><p>+92 300 0000000<br>hello@nafuant.pk</p></div>
+    </div>
+    <div class="footer__base">
+      <div class="container footer__base-inner">
+        <span>© Nafuant. All rights reserved.</span>
+        <nav class="footer__links"><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a></nav>
+      </div>
+    </div>
+  </footer>
+
+</div>
+</body>
+</html>
